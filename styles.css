@@ -107,7 +107,7 @@ a {
 
 .portrait {
   object-fit: cover;
-  object-position: 50% 8%;
+  object-position: 40% 5%;
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
 }
